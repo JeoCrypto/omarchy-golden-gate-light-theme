@@ -1,0 +1,36 @@
+mode = "light"
+
+# Golden Gate Light: warm white, near-black text, International Orange.
+# The dark theme's stone neutrals, lifted into the softer light of a
+# tinted glass desktop. Accent is deepened so it stays readable on white.
+accent = "#c4511a"
+selection = "#f3d7c8"
+muted = "#78716c"
+hyprland_active_border = "rgba(c4511acc)"
+hyprland_inactive_border = "rgba(1c191722)"
+
+background = "#f6f4f1"
+dark_background = "#eeece8"
+darker_background = "#e4e1dc"
+lighter_background = "#fbfaf8"
+
+foreground = "#1c1917"
+dark_foreground = "#57534e"
+light_foreground = "#44403c"
+bright_foreground = "#0c0a09"
+
+red = "#be3d38"
+yellow = "#9a6708"
+orange = "#c4511a"
+green = "#4d6b32"
+cyan = "#1f6f68"
+blue = "#2f5f8a"
+magenta = "#8a4d78"
+brown = "#7a4e32"
+
+bright_red = "#d4655c"
+bright_yellow = "#a37b1a"
+bright_green = "#5f8440"
+bright_cyan = "#2a8a82"
+bright_blue = "#3d78a8"
+bright_magenta = "#a86494"
