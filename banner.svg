@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480">
+  <defs>
+    <radialGradient id="glow" cx="1180" cy="420" r="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3c9ae"/>
+      <stop offset="0.45" stop-color="#f6e2d4"/>
+      <stop offset="1" stop-color="#f6f4f1"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0.28" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.52" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="m"><rect width="1600" height="480" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1600" height="480" fill="#f6f4f1"/>
+  <rect width="1600" height="480" fill="url(#glow)"/>
+  <g mask="url(#m)" fill="none" stroke="#c4511a">
+    <path d="M 816 80 Q 1100 480 1384 80" stroke-width="2.5"/>
+    <path d="M 816 80 Q 640 300 430 384" stroke-width="2.5"/>
+    <path d="M 1384 80 Q 1500 250 1600 310" stroke-width="2.5"/>
+    <g fill="#c4511a" stroke="none">
+      <rect x="806" y="45" width="20" height="425"/>
+      <rect x="1374" y="45" width="20" height="425"/>
+      <rect x="430" y="383" width="1170" height="11"/>
+      <rect x="430" y="466" width="1170" height="4"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1599" height="479" fill="none" stroke="#1c1917" stroke-opacity="0.08"/>
+  <text x="104" y="162" font-family="Inter" font-weight="700" font-size="20" letter-spacing="5" fill="#c4511a">FOR OMARCHY</text>
+  <text x="102" y="262" font-family="Atkinson Hyperlegible Next" font-weight="700" font-size="74" fill="#1c1917">Golden Gate Light</text>
+  <text x="104" y="330" font-family="Inter" font-size="28" fill="#57534e">A warm, bright, macOS-inspired theme for Omarchy</text>
+</svg>
