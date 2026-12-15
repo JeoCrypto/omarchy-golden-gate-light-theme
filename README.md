@@ -9,6 +9,10 @@
   <img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-c4511a?style=flat-square&labelColor=f6f4f1">
 </p>
 
+<p align="center">
+  <img src="preview.png" alt="Golden Gate Light: colors.toml and the README open in Neovim, side by side on the warm-white desktop" width="100%">
+</p>
+
 The light companion to [Golden Gate](https://github.com/JeoCrypto/omarchy-golden-gate-theme). Same frosted shell, lifted into daylight.
 
 ## Get started
