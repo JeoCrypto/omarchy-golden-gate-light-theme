@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="banner.jpg" alt="Golden Gate Light, for Omarchy" width="100%">
+</p>
+
+<p align="center">
   <b>Golden Gate Light: a warm, bright, macOS-inspired theme for <a href="https://omarchy.org">Omarchy</a>.</b><br>
   Warm white glass · near-black text · International Orange accents · four daylight wallpapers
 </p>
