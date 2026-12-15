@@ -55,4 +55,4 @@ Blur behind the bar and menus, rounded windows, titlebars on every window and a 
   <a href="https://github.com/JeoCrypto/omarchy-snap-layouts">Snap Layouts</a>
 </p>
 
-<p align="center"><sub>Contributed by <a href="https://vgsi.pt">VGSI</a> · MIT licence.</sub></p>
+<p align="center"><sub>Contributed by <a href="https://vgsi.pt">VGSI</a> · MIT licence. The wallpapers were made for this theme and are covered by the same licence.</sub></p>
