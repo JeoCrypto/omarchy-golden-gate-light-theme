@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  <img src="demo.webp" alt="Golden Gate Light demo: switching live from Omarchy's default theme, then the tinted-glass menu and dock" width="100%">
+</p>
+
+<p align="center">
   <img src="preview.png" alt="Golden Gate Light: the bar, and colors.toml and the README open in Neovim in Berkeley Mono, side by side on the warm-white desktop" width="100%">
 </p>
 
