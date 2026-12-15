@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="preview.png" alt="Golden Gate Light: colors.toml and the README open in Neovim, side by side on the warm-white desktop" width="100%">
+  <img src="preview.png" alt="Golden Gate Light: the bar, and colors.toml and the README open in Neovim in Berkeley Mono, side by side on the warm-white desktop" width="100%">
 </p>
 
 The light companion to [Golden Gate](https://github.com/JeoCrypto/omarchy-golden-gate-theme). Same frosted shell, lifted into daylight.
@@ -51,6 +51,11 @@ Then pick **Golden Gate Light** in the theme menu, or run `omarchy theme set gol
 ## Recommended extras
 
 Blur behind the bar and menus, rounded windows, titlebars on every window and a compact Chrome all come from the dark theme's repo: see [Recommended extras](https://github.com/JeoCrypto/omarchy-golden-gate-theme#recommended-extras) and its `extras/` folder. They work the same with this theme.
+
+**Fonts used in the preview:**
+
+- [Berkeley Mono](https://usgraphics.com/products/berkeley-mono) for terminals, Neovim and the bar. It's a paid font from U.S. Graphics Company: buy it, put the font files in `~/.local/share/fonts/`, then run `omarchy font set "Berkeley Mono"`
+- [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont) and [Inter](https://rsms.me/inter/) (both free) for menus, titlebars and apps
 
 ---
 
